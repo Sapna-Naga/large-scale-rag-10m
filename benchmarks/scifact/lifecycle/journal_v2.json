@@ -1,0 +1,511 @@
+{
+  "stages": [
+    {
+      "stage": "initial",
+      "snapshot": {
+        "rows": {
+          "581832": {
+            "version": 1,
+            "operation": "upsert",
+            "hash": "fb35aadf504e80a04076149b2489439339aaa127375221cb7f09c322bdb10790",
+            "pending": 0,
+            "chunks": 3
+          },
+          "5836": {
+            "version": 1,
+            "operation": "upsert",
+            "hash": "ed0d8c64a9d143f0e35c30cc43c6acd04b1bd7f1ac23081abf261f7dd406f106",
+            "pending": 0,
+            "chunks": 1
+          },
+          "7912": {
+            "version": 1,
+            "operation": "upsert",
+            "hash": "8f11128ce2d152beb8586569ac9980bbe7fbe0886bf8474fa1e96e045149a447",
+            "pending": 0,
+            "chunks": 1
+          }
+        },
+        "points": 5,
+        "pending": 0,
+        "point_sha256": {
+          "1d516c75-4f92-5c1b-8040-ae00196a2741": "b1006010e078b289755b03eb3b5aab5a5591c1c449f4226a47375c5d8569384b",
+          "2ff9dc2c-6889-5654-9022-548dc13840a5": "6b355263ab1cfc4c87a8058b27336985cc18824f192943600d802d48ec047ce0",
+          "64c432c8-af28-5cd0-aea7-183ed3e928fc": "c5118716d91df8ec14ac07c0cd57f1c78a733989637a854072793a5e9342b50e",
+          "a56a4bd2-a8b2-52cd-9a50-b1379664fded": "bf18dcb4e3c0a3d43c5daba1805849d371f90557b8ccd9f92df09604d67a443a",
+          "dd60567f-e372-5136-b2c5-302570db1ac8": "660d8ce7312b6c4112a42bbb73aa2173a4d9c197cbca406b40a1f275cc0ed871"
+        }
+      }
+    },
+    {
+      "stage": "same_revision_replay",
+      "snapshot": {
+        "rows": {
+          "581832": {
+            "version": 1,
+            "operation": "upsert",
+            "hash": "fb35aadf504e80a04076149b2489439339aaa127375221cb7f09c322bdb10790",
+            "pending": 0,
+            "chunks": 3
+          },
+          "5836": {
+            "version": 1,
+            "operation": "upsert",
+            "hash": "ed0d8c64a9d143f0e35c30cc43c6acd04b1bd7f1ac23081abf261f7dd406f106",
+            "pending": 0,
+            "chunks": 1
+          },
+          "7912": {
+            "version": 1,
+            "operation": "upsert",
+            "hash": "8f11128ce2d152beb8586569ac9980bbe7fbe0886bf8474fa1e96e045149a447",
+            "pending": 0,
+            "chunks": 1
+          }
+        },
+        "points": 5,
+        "pending": 0,
+        "point_sha256": {
+          "1d516c75-4f92-5c1b-8040-ae00196a2741": "b1006010e078b289755b03eb3b5aab5a5591c1c449f4226a47375c5d8569384b",
+          "2ff9dc2c-6889-5654-9022-548dc13840a5": "6b355263ab1cfc4c87a8058b27336985cc18824f192943600d802d48ec047ce0",
+          "64c432c8-af28-5cd0-aea7-183ed3e928fc": "c5118716d91df8ec14ac07c0cd57f1c78a733989637a854072793a5e9342b50e",
+          "a56a4bd2-a8b2-52cd-9a50-b1379664fded": "bf18dcb4e3c0a3d43c5daba1805849d371f90557b8ccd9f92df09604d67a443a",
+          "dd60567f-e372-5136-b2c5-302570db1ac8": "660d8ce7312b6c4112a42bbb73aa2173a4d9c197cbca406b40a1f275cc0ed871"
+        }
+      }
+    },
+    {
+      "stage": "new_revision_same_content",
+      "snapshot": {
+        "rows": {
+          "581832": {
+            "version": 2,
+            "operation": "upsert",
+            "hash": "fb35aadf504e80a04076149b2489439339aaa127375221cb7f09c322bdb10790",
+            "pending": 0,
+            "chunks": 3
+          },
+          "5836": {
+            "version": 1,
+            "operation": "upsert",
+            "hash": "ed0d8c64a9d143f0e35c30cc43c6acd04b1bd7f1ac23081abf261f7dd406f106",
+            "pending": 0,
+            "chunks": 1
+          },
+          "7912": {
+            "version": 1,
+            "operation": "upsert",
+            "hash": "8f11128ce2d152beb8586569ac9980bbe7fbe0886bf8474fa1e96e045149a447",
+            "pending": 0,
+            "chunks": 1
+          }
+        },
+        "points": 5,
+        "pending": 0,
+        "point_sha256": {
+          "1d516c75-4f92-5c1b-8040-ae00196a2741": "b1006010e078b289755b03eb3b5aab5a5591c1c449f4226a47375c5d8569384b",
+          "2ff9dc2c-6889-5654-9022-548dc13840a5": "6b355263ab1cfc4c87a8058b27336985cc18824f192943600d802d48ec047ce0",
+          "64c432c8-af28-5cd0-aea7-183ed3e928fc": "c5118716d91df8ec14ac07c0cd57f1c78a733989637a854072793a5e9342b50e",
+          "a56a4bd2-a8b2-52cd-9a50-b1379664fded": "bf18dcb4e3c0a3d43c5daba1805849d371f90557b8ccd9f92df09604d67a443a",
+          "dd60567f-e372-5136-b2c5-302570db1ac8": "660d8ce7312b6c4112a42bbb73aa2173a4d9c197cbca406b40a1f275cc0ed871"
+        }
+      }
+    },
+    {
+      "stage": "shortened",
+      "snapshot": {
+        "rows": {
+          "5836": {
+            "version": 1,
+            "operation": "upsert",
+            "hash": "ed0d8c64a9d143f0e35c30cc43c6acd04b1bd7f1ac23081abf261f7dd406f106",
+            "pending": 0,
+            "chunks": 1
+          },
+          "7912": {
+            "version": 1,
+            "operation": "upsert",
+            "hash": "8f11128ce2d152beb8586569ac9980bbe7fbe0886bf8474fa1e96e045149a447",
+            "pending": 0,
+            "chunks": 1
+          },
+          "581832": {
+            "version": 3,
+            "operation": "upsert",
+            "hash": "47a751ccda836e3eb49fbc6aec3052945ae60f03242dc23400c19533dbb3ba05",
+            "pending": 0,
+            "chunks": 1
+          }
+        },
+        "points": 3,
+        "pending": 0,
+        "point_sha256": {
+          "2ff9dc2c-6889-5654-9022-548dc13840a5": "bf07fc212ffa9931a1bbc1a8321ec2063887430d7a99fe90633d75be7703cb9e",
+          "a56a4bd2-a8b2-52cd-9a50-b1379664fded": "bf18dcb4e3c0a3d43c5daba1805849d371f90557b8ccd9f92df09604d67a443a",
+          "dd60567f-e372-5136-b2c5-302570db1ac8": "660d8ce7312b6c4112a42bbb73aa2173a4d9c197cbca406b40a1f275cc0ed871"
+        }
+      }
+    },
+    {
+      "stage": "pending_update",
+      "snapshot": {
+        "rows": {
+          "5836": {
+            "version": 1,
+            "operation": "upsert",
+            "hash": "ed0d8c64a9d143f0e35c30cc43c6acd04b1bd7f1ac23081abf261f7dd406f106",
+            "pending": 0,
+            "chunks": 1
+          },
+          "7912": {
+            "version": 1,
+            "operation": "upsert",
+            "hash": "8f11128ce2d152beb8586569ac9980bbe7fbe0886bf8474fa1e96e045149a447",
+            "pending": 0,
+            "chunks": 1
+          },
+          "581832": {
+            "version": 4,
+            "operation": "upsert",
+            "hash": "fb35aadf504e80a04076149b2489439339aaa127375221cb7f09c322bdb10790",
+            "pending": 1,
+            "chunks": 0
+          }
+        },
+        "points": 4,
+        "pending": 1,
+        "point_sha256": {
+          "1d516c75-4f92-5c1b-8040-ae00196a2741": "b1006010e078b289755b03eb3b5aab5a5591c1c449f4226a47375c5d8569384b",
+          "2ff9dc2c-6889-5654-9022-548dc13840a5": "6b355263ab1cfc4c87a8058b27336985cc18824f192943600d802d48ec047ce0",
+          "a56a4bd2-a8b2-52cd-9a50-b1379664fded": "bf18dcb4e3c0a3d43c5daba1805849d371f90557b8ccd9f92df09604d67a443a",
+          "dd60567f-e372-5136-b2c5-302570db1ac8": "660d8ce7312b6c4112a42bbb73aa2173a4d9c197cbca406b40a1f275cc0ed871"
+        }
+      }
+    },
+    {
+      "stage": "recovered_update",
+      "snapshot": {
+        "rows": {
+          "5836": {
+            "version": 1,
+            "operation": "upsert",
+            "hash": "ed0d8c64a9d143f0e35c30cc43c6acd04b1bd7f1ac23081abf261f7dd406f106",
+            "pending": 0,
+            "chunks": 1
+          },
+          "7912": {
+            "version": 1,
+            "operation": "upsert",
+            "hash": "8f11128ce2d152beb8586569ac9980bbe7fbe0886bf8474fa1e96e045149a447",
+            "pending": 0,
+            "chunks": 1
+          },
+          "581832": {
+            "version": 4,
+            "operation": "upsert",
+            "hash": "fb35aadf504e80a04076149b2489439339aaa127375221cb7f09c322bdb10790",
+            "pending": 0,
+            "chunks": 3
+          }
+        },
+        "points": 5,
+        "pending": 0,
+        "point_sha256": {
+          "1d516c75-4f92-5c1b-8040-ae00196a2741": "b1006010e078b289755b03eb3b5aab5a5591c1c449f4226a47375c5d8569384b",
+          "2ff9dc2c-6889-5654-9022-548dc13840a5": "6b355263ab1cfc4c87a8058b27336985cc18824f192943600d802d48ec047ce0",
+          "64c432c8-af28-5cd0-aea7-183ed3e928fc": "c5118716d91df8ec14ac07c0cd57f1c78a733989637a854072793a5e9342b50e",
+          "a56a4bd2-a8b2-52cd-9a50-b1379664fded": "bf18dcb4e3c0a3d43c5daba1805849d371f90557b8ccd9f92df09604d67a443a",
+          "dd60567f-e372-5136-b2c5-302570db1ac8": "660d8ce7312b6c4112a42bbb73aa2173a4d9c197cbca406b40a1f275cc0ed871"
+        }
+      }
+    },
+    {
+      "stage": "stale_update_rejected",
+      "snapshot": {
+        "rows": {
+          "5836": {
+            "version": 1,
+            "operation": "upsert",
+            "hash": "ed0d8c64a9d143f0e35c30cc43c6acd04b1bd7f1ac23081abf261f7dd406f106",
+            "pending": 0,
+            "chunks": 1
+          },
+          "7912": {
+            "version": 1,
+            "operation": "upsert",
+            "hash": "8f11128ce2d152beb8586569ac9980bbe7fbe0886bf8474fa1e96e045149a447",
+            "pending": 0,
+            "chunks": 1
+          },
+          "581832": {
+            "version": 4,
+            "operation": "upsert",
+            "hash": "fb35aadf504e80a04076149b2489439339aaa127375221cb7f09c322bdb10790",
+            "pending": 0,
+            "chunks": 3
+          }
+        },
+        "points": 5,
+        "pending": 0,
+        "point_sha256": {
+          "1d516c75-4f92-5c1b-8040-ae00196a2741": "b1006010e078b289755b03eb3b5aab5a5591c1c449f4226a47375c5d8569384b",
+          "2ff9dc2c-6889-5654-9022-548dc13840a5": "6b355263ab1cfc4c87a8058b27336985cc18824f192943600d802d48ec047ce0",
+          "64c432c8-af28-5cd0-aea7-183ed3e928fc": "c5118716d91df8ec14ac07c0cd57f1c78a733989637a854072793a5e9342b50e",
+          "a56a4bd2-a8b2-52cd-9a50-b1379664fded": "bf18dcb4e3c0a3d43c5daba1805849d371f90557b8ccd9f92df09604d67a443a",
+          "dd60567f-e372-5136-b2c5-302570db1ac8": "660d8ce7312b6c4112a42bbb73aa2173a4d9c197cbca406b40a1f275cc0ed871"
+        }
+      }
+    },
+    {
+      "stage": "pending_delete",
+      "snapshot": {
+        "rows": {
+          "7912": {
+            "version": 1,
+            "operation": "upsert",
+            "hash": "8f11128ce2d152beb8586569ac9980bbe7fbe0886bf8474fa1e96e045149a447",
+            "pending": 0,
+            "chunks": 1
+          },
+          "581832": {
+            "version": 4,
+            "operation": "upsert",
+            "hash": "fb35aadf504e80a04076149b2489439339aaa127375221cb7f09c322bdb10790",
+            "pending": 0,
+            "chunks": 3
+          },
+          "5836": {
+            "version": 2,
+            "operation": "delete",
+            "hash": null,
+            "pending": 1,
+            "chunks": 0
+          }
+        },
+        "points": 4,
+        "pending": 1,
+        "point_sha256": {
+          "1d516c75-4f92-5c1b-8040-ae00196a2741": "b1006010e078b289755b03eb3b5aab5a5591c1c449f4226a47375c5d8569384b",
+          "2ff9dc2c-6889-5654-9022-548dc13840a5": "6b355263ab1cfc4c87a8058b27336985cc18824f192943600d802d48ec047ce0",
+          "64c432c8-af28-5cd0-aea7-183ed3e928fc": "c5118716d91df8ec14ac07c0cd57f1c78a733989637a854072793a5e9342b50e",
+          "dd60567f-e372-5136-b2c5-302570db1ac8": "660d8ce7312b6c4112a42bbb73aa2173a4d9c197cbca406b40a1f275cc0ed871"
+        }
+      }
+    },
+    {
+      "stage": "recovered_delete",
+      "snapshot": {
+        "rows": {
+          "7912": {
+            "version": 1,
+            "operation": "upsert",
+            "hash": "8f11128ce2d152beb8586569ac9980bbe7fbe0886bf8474fa1e96e045149a447",
+            "pending": 0,
+            "chunks": 1
+          },
+          "581832": {
+            "version": 4,
+            "operation": "upsert",
+            "hash": "fb35aadf504e80a04076149b2489439339aaa127375221cb7f09c322bdb10790",
+            "pending": 0,
+            "chunks": 3
+          },
+          "5836": {
+            "version": 2,
+            "operation": "delete",
+            "hash": null,
+            "pending": 0,
+            "chunks": 0
+          }
+        },
+        "points": 4,
+        "pending": 0,
+        "point_sha256": {
+          "1d516c75-4f92-5c1b-8040-ae00196a2741": "b1006010e078b289755b03eb3b5aab5a5591c1c449f4226a47375c5d8569384b",
+          "2ff9dc2c-6889-5654-9022-548dc13840a5": "6b355263ab1cfc4c87a8058b27336985cc18824f192943600d802d48ec047ce0",
+          "64c432c8-af28-5cd0-aea7-183ed3e928fc": "c5118716d91df8ec14ac07c0cd57f1c78a733989637a854072793a5e9342b50e",
+          "dd60567f-e372-5136-b2c5-302570db1ac8": "660d8ce7312b6c4112a42bbb73aa2173a4d9c197cbca406b40a1f275cc0ed871"
+        }
+      }
+    },
+    {
+      "stage": "stale_resurrection_rejected",
+      "snapshot": {
+        "rows": {
+          "7912": {
+            "version": 1,
+            "operation": "upsert",
+            "hash": "8f11128ce2d152beb8586569ac9980bbe7fbe0886bf8474fa1e96e045149a447",
+            "pending": 0,
+            "chunks": 1
+          },
+          "581832": {
+            "version": 4,
+            "operation": "upsert",
+            "hash": "fb35aadf504e80a04076149b2489439339aaa127375221cb7f09c322bdb10790",
+            "pending": 0,
+            "chunks": 3
+          },
+          "5836": {
+            "version": 2,
+            "operation": "delete",
+            "hash": null,
+            "pending": 0,
+            "chunks": 0
+          }
+        },
+        "points": 4,
+        "pending": 0,
+        "point_sha256": {
+          "1d516c75-4f92-5c1b-8040-ae00196a2741": "b1006010e078b289755b03eb3b5aab5a5591c1c449f4226a47375c5d8569384b",
+          "2ff9dc2c-6889-5654-9022-548dc13840a5": "6b355263ab1cfc4c87a8058b27336985cc18824f192943600d802d48ec047ce0",
+          "64c432c8-af28-5cd0-aea7-183ed3e928fc": "c5118716d91df8ec14ac07c0cd57f1c78a733989637a854072793a5e9342b50e",
+          "dd60567f-e372-5136-b2c5-302570db1ac8": "660d8ce7312b6c4112a42bbb73aa2173a4d9c197cbca406b40a1f275cc0ed871"
+        }
+      }
+    },
+    {
+      "stage": "delete_and_recovery_replay",
+      "snapshot": {
+        "rows": {
+          "7912": {
+            "version": 1,
+            "operation": "upsert",
+            "hash": "8f11128ce2d152beb8586569ac9980bbe7fbe0886bf8474fa1e96e045149a447",
+            "pending": 0,
+            "chunks": 1
+          },
+          "581832": {
+            "version": 4,
+            "operation": "upsert",
+            "hash": "fb35aadf504e80a04076149b2489439339aaa127375221cb7f09c322bdb10790",
+            "pending": 0,
+            "chunks": 3
+          },
+          "5836": {
+            "version": 2,
+            "operation": "delete",
+            "hash": null,
+            "pending": 0,
+            "chunks": 0
+          }
+        },
+        "points": 4,
+        "pending": 0,
+        "point_sha256": {
+          "1d516c75-4f92-5c1b-8040-ae00196a2741": "b1006010e078b289755b03eb3b5aab5a5591c1c449f4226a47375c5d8569384b",
+          "2ff9dc2c-6889-5654-9022-548dc13840a5": "6b355263ab1cfc4c87a8058b27336985cc18824f192943600d802d48ec047ce0",
+          "64c432c8-af28-5cd0-aea7-183ed3e928fc": "c5118716d91df8ec14ac07c0cd57f1c78a733989637a854072793a5e9342b50e",
+          "dd60567f-e372-5136-b2c5-302570db1ac8": "660d8ce7312b6c4112a42bbb73aa2173a4d9c197cbca406b40a1f275cc0ed871"
+        }
+      }
+    },
+    {
+      "stage": "explicit_new_revision_restore",
+      "snapshot": {
+        "rows": {
+          "7912": {
+            "version": 1,
+            "operation": "upsert",
+            "hash": "8f11128ce2d152beb8586569ac9980bbe7fbe0886bf8474fa1e96e045149a447",
+            "pending": 0,
+            "chunks": 1
+          },
+          "581832": {
+            "version": 4,
+            "operation": "upsert",
+            "hash": "fb35aadf504e80a04076149b2489439339aaa127375221cb7f09c322bdb10790",
+            "pending": 0,
+            "chunks": 3
+          },
+          "5836": {
+            "version": 3,
+            "operation": "upsert",
+            "hash": "ed0d8c64a9d143f0e35c30cc43c6acd04b1bd7f1ac23081abf261f7dd406f106",
+            "pending": 0,
+            "chunks": 1
+          }
+        },
+        "points": 5,
+        "pending": 0,
+        "point_sha256": {
+          "1d516c75-4f92-5c1b-8040-ae00196a2741": "b1006010e078b289755b03eb3b5aab5a5591c1c449f4226a47375c5d8569384b",
+          "2ff9dc2c-6889-5654-9022-548dc13840a5": "6b355263ab1cfc4c87a8058b27336985cc18824f192943600d802d48ec047ce0",
+          "64c432c8-af28-5cd0-aea7-183ed3e928fc": "c5118716d91df8ec14ac07c0cd57f1c78a733989637a854072793a5e9342b50e",
+          "a56a4bd2-a8b2-52cd-9a50-b1379664fded": "bf18dcb4e3c0a3d43c5daba1805849d371f90557b8ccd9f92df09604d67a443a",
+          "dd60567f-e372-5136-b2c5-302570db1ac8": "660d8ce7312b6c4112a42bbb73aa2173a4d9c197cbca406b40a1f275cc0ed871"
+        }
+      }
+    },
+    {
+      "stage": "final_delete",
+      "snapshot": {
+        "rows": {
+          "7912": {
+            "version": 1,
+            "operation": "upsert",
+            "hash": "8f11128ce2d152beb8586569ac9980bbe7fbe0886bf8474fa1e96e045149a447",
+            "pending": 0,
+            "chunks": 1
+          },
+          "581832": {
+            "version": 4,
+            "operation": "upsert",
+            "hash": "fb35aadf504e80a04076149b2489439339aaa127375221cb7f09c322bdb10790",
+            "pending": 0,
+            "chunks": 3
+          },
+          "5836": {
+            "version": 4,
+            "operation": "delete",
+            "hash": null,
+            "pending": 0,
+            "chunks": 0
+          }
+        },
+        "points": 4,
+        "pending": 0,
+        "point_sha256": {
+          "1d516c75-4f92-5c1b-8040-ae00196a2741": "b1006010e078b289755b03eb3b5aab5a5591c1c449f4226a47375c5d8569384b",
+          "2ff9dc2c-6889-5654-9022-548dc13840a5": "6b355263ab1cfc4c87a8058b27336985cc18824f192943600d802d48ec047ce0",
+          "64c432c8-af28-5cd0-aea7-183ed3e928fc": "c5118716d91df8ec14ac07c0cd57f1c78a733989637a854072793a5e9342b50e",
+          "dd60567f-e372-5136-b2c5-302570db1ac8": "660d8ce7312b6c4112a42bbb73aa2173a4d9c197cbca406b40a1f275cc0ed871"
+        }
+      }
+    }
+  ],
+  "documents": [
+    {
+      "id": "581832",
+      "hash": "fb35aadf504e80a04076149b2489439339aaa127375221cb7f09c322bdb10790",
+      "chunks": 3
+    },
+    {
+      "id": "5836",
+      "hash": "ed0d8c64a9d143f0e35c30cc43c6acd04b1bd7f1ac23081abf261f7dd406f106",
+      "chunks": 1
+    },
+    {
+      "id": "7912",
+      "hash": "8f11128ce2d152beb8586569ac9980bbe7fbe0886bf8474fa1e96e045149a447",
+      "chunks": 1
+    }
+  ],
+  "collection": "rag_documents_lifecycle_v2",
+  "config_signature": "[\"http://127.0.0.1:6333\", \"rag_documents_lifecycle_v2\", \"BAAI/bge-small-en-v1.5\", null, 384, 32]",
+  "corpus_sha256": "a393a49ff5c447468f1dff507d351689f3bd0508f172d19f0994f119634b9852",
+  "protected_before": {
+    "rag_documents_v1_c384_o32": 6547,
+    "rag_documents_v1_c384_o32_hnsw": 6547,
+    "rag_documents_v1_c384_o32_hnsw_int8": 6547,
+    "rag_documents_lifecycle_v1": 4
+  },
+  "protected_after": {
+    "rag_documents_v1_c384_o32": 6547,
+    "rag_documents_v1_c384_o32_hnsw": 6547,
+    "rag_documents_v1_c384_o32_hnsw_int8": 6547,
+    "rag_documents_lifecycle_v1": 4
+  },
+  "timestamp_ist": "2026-12-02T20:16:49.988008+05:30",
+  "scope": "Single writer, controlled exceptions, reopened journal in same process; API stopped"
+}
